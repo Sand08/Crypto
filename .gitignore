@@ -2,3 +2,14 @@ venv/
 *.pyc
 __pycache__/
 .DS_Store
+
+# Build artifacts and dbt
+*.jar
+target/
+dbt_packages/
+logs/
+
+# Secrets
+.env
+*.json.key
+service-account*.json
